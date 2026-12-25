@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MEGA BAKERS — Cakes, Pizza, Biscuits &amp; Sweets in I-11/2, Islamabad</title>
+<meta name="description" content="MEGA BAKERS demo menu: 110 items across Fast Food, Cakes, Biscuits, Sweets, Desserts and Deals. Order on WhatsApp, cash on delivery or pay at pickup. Inayat Market, I-11/2, Islamabad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fffbf5;--surface:#fff;--surface2:#f3ebfc;--text:#241a2e;--dim:#6f6480;--border:#e7dcf5;--accent:#4b1e78;--accent2:#7b3fc4;--lav:#c9a8e8;--gold:#9a6b1f;--pink:#e8a0bf;--on-accent:#fff;--grad:linear-gradient(135deg,#4b1e78,#7b3fc4 55%,#c05a8e);--shadow:0 6px 20px -8px rgba(75,30,120,.25);--shadow2:0 18px 40px -14px rgba(75,30,120,.38);--wa:#128c4a}
+@media(prefers-color-scheme:dark){:root{--bg:#171021;--surface:#221633;--surface2:#2c1d42;--text:#f5eefc;--dim:#b9a8d0;--border:#3d2a57;--accent:#a06fe0;--accent2:#c9a8e8;--on-accent:#1c1029;--gold:#e3b96a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+h1,h2,h3,.display{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}img{background:var(--surface2);display:block}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.demo-bar{background:var(--accent);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:8px 14px}
+@media(prefers-color-scheme:dark){.demo-bar{background:#2c1d42;color:var(--text)}}
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.head{display:flex;align-items:center;gap:14px;padding:10px 0}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:24px;letter-spacing:.04em;color:var(--accent);text-decoration:none;white-space:nowrap}
+.logo span{color:var(--gold)}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px}
+nav.main a:hover{background:var(--surface2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 22px;font-weight:700;font-size:15px;text-decoration:none;min-height:48px;transition:transform .12s ease,box-shadow .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-grad{background:var(--grad);color:#fff;box-shadow:var(--shadow)}
+.btn-ghost{background:var(--surface);color:var(--accent);border:1.5px solid var(--border)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:var(--shadow)}
+.cart-btn{position:relative;border:1.5px solid var(--border);background:var(--surface);border-radius:999px;padding:0 18px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.badge{position:absolute;top:-6px;right:-4px;background:var(--gold);color:#fff;font-size:12px;font-weight:800;min-width:22px;height:22px;border-radius:999px;display:none;align-items:center;justify-content:center;padding:0 6px}
+.badge.show{display:inline-flex}
+@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
+.badge.pop{animation:pop .42s cubic-bezier(.34,1.56,.64,1)}
+.hero{position:relative;overflow:hidden}
+.hero img{width:100%;height:min(560px,78svh);object-fit:cover}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,10,48,.82) 0%,rgba(28,10,48,.55) 52%,rgba(28,10,48,.08) 100%)}
+.hero-in{position:absolute;inset:0;display:flex;align-items:center}
+.hero-copy{max-width:600px;color:#fff;padding:24px 0}
+.hero-copy .kicker{font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase;color:var(--lav)}
+.hero-copy h1{font-size:clamp(32px,5.4vw,54px);margin:10px 0 12px}
+.hero-copy p{font-size:clamp(15px,2vw,18px);color:#f1e7fb;margin:0 0 22px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-badge{position:absolute;top:18px;right:18px;background:rgba(255,255,255,.94);color:#4b1e78;font-weight:800;font-size:13px;border-radius:999px;padding:9px 16px;box-shadow:var(--shadow)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.floaty{animation:floaty 4s ease-in-out infinite}
+.info-bar{background:var(--surface);border-bottom:1px solid var(--border)}
+.info{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:14px 0}
+.info div{text-align:center;padding:4px 8px}
+.info b{display:block;font-size:14px;color:var(--accent)}
+.info span{font-size:13.5px;color:var(--dim)}
+.info a{text-decoration:none;font-weight:600}
+section{padding:44px 0 8px}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.sec-head h2{font-size:clamp(26px,3.6vw,36px);color:var(--accent)}
+.sec-head p{margin:6px 0 0;color:var(--dim);max-width:560px}
+.dept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dept{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--border);background:var(--surface);text-align:left;padding:0;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;width:100%}
+@media(hover:hover){.dept:hover{transform:translateY(-4px);box-shadow:var(--shadow2)}}
+.dept img{width:100%;height:170px;object-fit:cover}
+.dept-body{padding:16px 18px 18px}
+.dept-body h3{font-size:22px;color:var(--accent)}
+.dept-body p{margin:6px 0 10px;color:var(--dim);font-size:14px}
+.dept-count{font-weight:800;font-size:13px;color:var(--gold)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--border);border-radius:999px;padding:0 18px;min-height:52px}
+.search input{flex:1;border:0;background:none;outline:none;min-height:48px;font-size:16px;min-width:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.chip{border:1.5px solid var(--border);background:var(--surface);border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--grad);color:#fff;border-color:transparent}
+.result-note{color:var(--dim);font-size:14px;margin:4px 0 0}
+.cat{margin-top:30px}
+.cat-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.cat-head img{width:64px;height:64px;border-radius:16px;object-fit:cover}
+.cat-head h3{font-size:24px;color:var(--accent)}
+.cat-head span{color:var(--dim);font-size:13.5px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow)}
+.card h4{margin:0;font-size:16.5px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:11.5px;font-weight:800;letter-spacing:.03em;border-radius:999px;padding:3px 10px;background:var(--surface2);color:var(--accent)}
+.tag.verify{background:#fdf0d5;color:#8a5a00}
+@media(prefers-color-scheme:dark){.tag.verify{background:#3d2f10;color:#e3b96a}}
+.card .row{margin-top:auto;display:flex;align-items:center;gap:10px}
+.price{font-weight:800;font-size:17px;color:var(--accent)}
+.price small{display:block;font-size:11.5px;color:var(--dim);font-weight:600}
+select.variant{flex:1;min-width:0;min-height:44px;border:1.5px solid var(--border);border-radius:12px;background:var(--surface);padding:0 10px;font-weight:600}
+.add{margin-left:auto;background:var(--grad);color:#fff;border:0;border-radius:999px;padding:0 20px;font-weight:800;min-height:44px;box-shadow:var(--shadow)}
+.add:active{transform:scale(.96)}
+.deal-items{margin:0;padding:0;list-style:none;color:var(--dim);font-size:14px}
+.deal-items li{padding:2px 0 2px 18px;position:relative}
+.deal-items li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+.empty{background:var(--surface);border:1.5px dashed var(--border);border-radius:18px;padding:36px 20px;text-align:center;color:var(--dim)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;margin-bottom:12px}
+.step h3{font-size:19px;color:var(--accent);margin-bottom:6px}
+.step p{margin:0;color:var(--dim);font-size:14.5px}
+.visit{background:var(--surface2);border-radius:24px;padding:28px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-bottom:44px}
+.visit h2{font-size:30px;color:var(--accent);margin-bottom:10px}
+.visit p{color:var(--dim);margin:0 0 8px}
+.visit .big{font-size:19px;font-weight:800;color:var(--text)}
+.visit-actions{display:flex;flex-direction:column;gap:12px;justify-content:center}
+footer{border-top:1px solid var(--border);padding:26px 0 110px;color:var(--dim);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.drawer-back{position:fixed;inset:0;background:rgba(24,10,40,.55);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
+.drawer-back.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100vw);background:var(--bg);z-index:61;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:var(--shadow2)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--border)}
+.drawer-head h2{font-size:24px;color:var(--accent)}
+.icon-btn{border:1.5px solid var(--border);background:var(--surface);width:44px;height:44px;border-radius:50%;font-size:18px;font-weight:800}
+.drawer-body{overflow-y:auto;padding:16px 20px;flex:1}
+.line{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.line-info{flex:1;min-width:0}
+.line-info b{display:block;font-size:15px}
+.line-info span{color:var(--dim);font-size:13px}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:38px;height:38px;min-height:38px;border-radius:50%;border:1.5px solid var(--border);background:var(--surface);font-weight:800;font-size:16px}
+.qty b{min-width:22px;text-align:center}
+.line-total{font-weight:800;color:var(--accent);white-space:nowrap}
+.remove{background:none;border:0;color:var(--dim);font-size:13px;font-weight:700;padding:6px 0;min-height:36px;text-decoration:underline}
+.field{margin-top:16px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.field input,.field textarea{width:100%;border:1.5px solid var(--border);border-radius:12px;background:var(--surface);padding:12px 14px;min-height:48px;font-size:16px}
+.radio-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.radio-row label{display:flex;align-items:center;gap:9px;border:1.5px solid var(--border);background:var(--surface);border-radius:12px;padding:12px;font-weight:700;font-size:14px;cursor:pointer;min-height:52px;margin:0}
+.radio-row input{width:20px;height:20px;accent-color:var(--accent2)}
+.total-row{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:16px 0 4px}
+.note{color:var(--dim);font-size:13px}
+.drawer-foot{padding:16px 20px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));border-top:1px solid var(--border);background:var(--surface);display:flex;flex-direction:column;gap:10px}
+.drawer-foot .btn{width:100%}
+.link-btn{background:none;border:0;color:var(--accent);font-weight:700;text-decoration:underline;min-height:40px}
+.bottom-bar{position:fixed;left:12px;right:12px;bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:50;display:none}
+.bottom-bar.show{display:block}
+.bottom-bar button{width:100%;background:var(--grad);color:#fff;border:0;border-radius:16px;padding:16px;font-weight:800;font-size:16px;box-shadow:var(--shadow2);display:flex;justify-content:space-between}
+.toast{position:fixed;left:50%;bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%);background:var(--grad);color:#fff;font-weight:700;border-radius:999px;padding:12px 22px;z-index:70;box-shadow:var(--shadow2);opacity:0;pointer-events:none;transition:opacity .25s;max-width:92vw;text-align:center}
+.toast.show{opacity:1}
+@media(max-width:900px){.dept-grid,.grid{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.visit{grid-template-columns:1fr}nav.main{display:none}}
+@media(max-width:560px){.dept-grid,.grid{grid-template-columns:1fr}.hero img{height:72svh}.hero-badge{display:none}.logo{font-size:20px}.head{gap:8px}.cart-btn{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo version — flyer prices pending owner confirmation. Your order opens in WhatsApp; nothing is saved online.</div>
+<header><div class="wrap head">
+<a class="logo" href="#top">MEGA <span>BAKERS</span></a>
+<nav class="main" aria-label="Main">
+<a href="#departments">Departments</a><a href="#menu">Menu</a><a href="#deals">Deals</a><a href="#visit">Visit us</a>
+</nav>
+<a class="btn btn-ghost" href="tel:+923395555225" style="margin-left:auto;padding:10px 18px;min-height:44px">Call</a>
+<button class="cart-btn" id="cartOpen" aria-label="Open cart">Cart<span class="badge" id="cartBadge">0</span></button>
+</div></header>
+
+<main id="top">
+<div class="hero">
+<img src="assets/pizza-800.webp" srcset="assets/pizza-400.webp 400w, assets/pizza-800.webp 800w" sizes="100vw" alt="Fresh pizza at MEGA BAKERS" fetchpriority="high" decoding="async">
+<div class="hero-shade"></div>
+<div class="hero-badge floaty">Cash on delivery · Pay at pickup</div>
+<div class="hero-in"><div class="wrap" style="width:100%"><div class="hero-copy">
+<div class="kicker">Inayat Market · I-11/2 · Islamabad</div>
+<h1>Fresh cakes, sizzling pizza and chai-time biscuits — one friendly order.</h1>
+<p>110 items across six departments, from 1-Pound cakes to XL pizza. Add what you like, then send the order on WhatsApp.</p>
+<div class="hero-ctas">
+<a class="btn btn-grad" href="#menu">Browse the menu</a>
+<a class="btn btn-wa" href="https://wa.me/923395555225?text=Assalamualaikum%20MEGA%20BAKERS%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+</div>
+</div></div></div>
+</div>
+
+<div class="info-bar"><div class="wrap info">
+<div><b>Visit</b><span>Inayat Market, I-11/2, Islamabad</span></div>
+<div><b>Call / WhatsApp</b><span><a href="tel:+923395555225">0339-5555225</a> · <a href="tel:+923251083333">0325-1083333</a></span></div>
+<div><b>Timings</b><span>Call for timings</span></div>
+<div><b>Payment</b><span>Cash on delivery · Pay at pickup</span></div>
+</div></div>
+
+<section id="departments"><div class="wrap">
+<div class="sec-head"><div><h2>Six departments, one counter</h2><p>Tap a department to jump straight to its items in the menu below.</p></div></div>
+<div class="dept-grid" id="deptGrid"></div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+<div class="sec-head"><div><h2>The menu</h2><p>Search by name — try “lotus”, “zinger” or “khatai” — or filter by department. Prices are the printed flyer prices, pending owner confirmation.</p></div></div>
+<div class="tools"><label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="search" type="search" placeholder="Search 110 items and 10 deals…" aria-label="Search the menu"></label></div>
+<div class="chips" id="chips" role="group" aria-label="Filter by department"></div>
+<p class="result-note" id="resultNote" aria-live="polite"></p>
+<div id="menuList"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<div class="sec-head"><div><h2>How ordering works</h2></div></div>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Add to cart</h3><p>Pick sizes — 1 or 2 Pound cakes, Small to XL pizzas — and add items or deals. Your cart stays in this browser only.</p></div>
+<div class="step"><div class="n">2</div><h3>Send on WhatsApp</h3><p>Checkout opens WhatsApp with your full order already written. Just press Send — no account, no online payment.</p></div>
+<div class="step"><div class="n">3</div><h3>Pay in cash</h3><p>Cash on delivery, or pay at pickup from Inayat Market, I-11/2. The bakery confirms your order on WhatsApp.</p></div>
+</div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+<div class="visit">
+<div>
+<h2>Visit MEGA BAKERS</h2>
+<p class="big">Inayat Market, I-11/2, Islamabad</p>
+<p>Call for timings. For cakes and large orders, WhatsApp us your list and we will confirm availability and price before you pay anything.</p>
+<p><a href="tel:+923395555225"><strong>0339-5555225</strong></a> · <a href="tel:+923251083333"><strong>0325-1083333</strong></a></p>
+</div>
+<div class="visit-actions">
+<a class="btn btn-wa" href="https://wa.me/923395555225?text=Assalamualaikum%20MEGA%20BAKERS%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Chat on WhatsApp</a>
+<a class="btn btn-ghost" href="tel:+923395555225">Call 0339-5555225</a>
+<a class="btn btn-ghost" href="#deals">See today's deals</a>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span><strong>MEGA BAKERS</strong> · Inayat Market, I-11/2, Islamabad · 0339-5555225 / 0325-1083333</span>
+<span>Demo version. Flyer prices pending owner confirmation; items marked “Price to confirm” need checking with the bakery.</span>
+</div></footer>
+
+<div class="bottom-bar" id="bottomBar"><button id="bottomCart"><span id="bottomLabel">View cart</span><span id="bottomTotal"></span></button></div>
+<div class="toast" id="toast" role="status"></div>
+
+<div class="drawer-back" id="drawerBack"></div>
+<aside class="drawer" id="drawer" aria-label="Your cart" aria-hidden="true">
+<div class="drawer-head"><h2>Your order</h2><button class="icon-btn" id="cartClose" aria-label="Close cart">✕</button></div>
+<div class="drawer-body">
+<div id="cartLines"></div>
+<div id="checkoutForm">
+<div class="field"><label for="custName">Your name</label><input id="custName" autocomplete="name" placeholder="e.g. Ahmed Khan"></div>
+<div class="field"><label for="custPhone">Mobile number</label><input id="custPhone" type="tel" autocomplete="tel" placeholder="03xx-xxxxxxx"></div>
+<div class="field"><label>How will you pay?</label>
+<div class="radio-row">
+<label><input type="radio" name="payType" value="Cash on delivery" checked> Cash on delivery</label>
+<label><input type="radio" name="payType" value="Pay at pickup"> Pay at pickup</label>
+</div></div>
+<div class="field" id="addrField"><label for="custAddr">Delivery address</label><textarea id="custAddr" rows="2" placeholder="House, street, sector…"></textarea></div>
+<div class="field"><label for="custNote">Note for the bakery (optional)</label><textarea id="custNote" rows="2" placeholder="Less spicy, write a name on the cake…"></textarea></div>
+<div class="total-row"><span>Total</span><span id="cartTotal">Rs. 0</span></div>
+<p class="note">Delivery charges, if any, are confirmed by the bakery on WhatsApp. This demo does not save orders online — WhatsApp is the order.</p>
+</div>
+</div>
+<div class="drawer-foot">
+<a class="btn btn-wa" id="waCheckout" href="#" target="_blank" rel="noopener">Send order on WhatsApp</a>
+<button class="link-btn" id="copySummary">Copy order summary</button>
+<button class="link-btn" id="clearCart">Clear cart</button>
+</div>
+</aside>
+
+<script>
+var DATA = {"categories":[{"name":"Biscuits","slug":"biscuits","imageKey":"biscuits","products":[{"name":"Mix Biscuits","variants":[["Regular",1800]]},{"name":"Cake Rusk","variants":[["Regular",1800]]},{"name":"Khalifa Khatai","variants":[["Regular",2200]]},{"name":"Cheese Tie","variants":[["Regular",1600]]},{"name":"Butter Puff","variants":[["Regular",1600]]},{"name":"French Hot","variants":[["Regular",1600]]},{"name":"Bakarkhani","variants":[["Regular",100]]},{"name":"Chicken Patty","variants":[["Regular",130]]},{"name":"Vegetable Patty","variants":[["Regular",100]]},{"name":"Dry Fruit Cake","variants":[["1 Pound",1000],["2 Pound",2000]]},{"name":"Tea Cake Small","variants":[["Regular",300]]},{"name":"Tea Cake Large","variants":[["Regular",550]]},{"name":"Fruit Cake Small","variants":[["Regular",350]]},{"name":"Fruit Cake Large","variants":[["Regular",600]]},{"name":"Arabian Sweets","variants":[["Regular",2000]]},{"name":"Basbousa","variants":[["Regular",2100]]}]},{"name":"Sweets","slug":"sweets","imageKey":"sweets","products":[{"name":"Mix Sweets","variants":[["Regular",1000]],"featured":true},{"name":"Barfi","variants":[["Regular",1200]]},{"name":"Gulab Jaman","variants":[["Regular",1200]]},{"name":"Rusgula","variants":[["Regular",1200]]},{"name":"Special Sweet","variants":[["Regular",1400]]},{"name":"Qalaqand","variants":[["Regular",1600]]},{"name":"Badam Barfi","variants":[["Regular",1500]]}]},{"name":"Cakes","slug":"cakes","imageKey":"cakes","products":[{"name":"Lotus Cake","variants":[["1 Pound",1200],["2 Pound",2400]],"featured":true},{"name":"Honey Cake","variants":[["1 Pound",1100],["2 Pound",2200]]},{"name":"Chocolate Fudge Cake","variants":[["1 Pound",1100],["2 Pound",2200]],"verify":true},{"name":"Red Velvet Cake","variants":[["1 Pound",900],["2 Pound",1800]]},{"name":"Brownie Cake","variants":[["1 Pound",1000],["2 Pound",2000]]}]},{"name":"Fresh Cream Cakes","slug":"fresh-cream-cakes","imageKey":"fresh-cream","products":[{"name":"Pine Apple Cake","variants":[["1 Pound",900],["2 Pound",1800]],"featured":true},{"name":"Black Forest Cake","variants":[["1 Pound",900],["2 Pound",1800]]},{"name":"Chocolate Chip Cake","variants":[["1 Pound",900],["2 Pound",1800]]},{"name":"Caramel Cake","variants":[["1 Pound",900],["2 Pound",1800]]},{"name":"Coffee Cake","variants":[["1 Pound",900],["2 Pound",1800]]},{"name":"Oreo Cake","variants":[["1 Pound",900],["2 Pound",1800]]},{"name":"Mix Fruit Cake","variants":[["1 Pound",900],["2 Pound",1800]]},{"name":"Chocolate Dutch Cake","variants":[["1 Pound",1000],["2 Pound",2000]]}]},{"name":"Flavour Cakes","slug":"flavour-cakes","imageKey":"flavour","products":[{"name":"Snickers Cake","variants":[["1 Pound",1100],["2 Pound",2200]],"featured":true},{"name":"Mars Cake","variants":[["1 Pound",1100],["2 Pound",2200]]},{"name":"Dairy Milk Cake","variants":[["1 Pound",1000],["2 Pound",2000]]},{"name":"Kit Kat Cake","variants":[["1 Pound",1200],["2 Pound",2400]]},{"name":"Bounty Cake","variants":[["1 Pound",1200],["2 Pound",2400]]},{"name":"Banana Bread","variants":[["1 Pound",1000],["2 Pound",2000]]},{"name":"Cheese Cake","variants":[["1 Pound",2000],["2 Pound",4000]]},{"name":"Molten Lava","variants":[["Regular",550]]},{"name":"3 Milky Cake","variants":[["1 Pound",1200],["2 Pound",2400]]},{"name":"Pistachio Cake","variants":[["1 Pound",1150],["2 Pound",2300]]},{"name":"Farro Cake","variants":[["1 Pound",1050],["2 Pound",2100]]}]},{"name":"Mousse Cakes","slug":"mousse-cakes","imageKey":"mousse","products":[{"name":"Chocolate Deathly Cake","variants":[["1 Pound",1200],["2 Pound",2400]]},{"name":"Strawberry Cake","variants":[["1 Pound",1100],["2 Pound",2200]]},{"name":"Blue Berry Cake","variants":[["1 Pound",1150],["2 Pound",2350]]},{"name":"Mocha Java Cake","variants":[["1 Pound",1200],["2 Pound",2400]]}]},{"name":"Brownies","slug":"brownies","imageKey":"brownies","products":[{"name":"Walnut Brownie","variants":[["Regular",250]],"featured":true},{"name":"Fudge Brownie","variants":[["Regular",250]]},{"name":"Kit Kat Brownie","variants":[["Regular",250]]},{"name":"Bounty Brownie","variants":[["Regular",250]]},{"name":"Nutella Brownie","variants":[["Regular",250]]},{"name":"Oreo Brownie","variants":[["Regular",250]]}]},{"name":"Pastries","slug":"pastries","imageKey":"pastries","products":[{"name":"Pineapple Pastry","variants":[["Regular",120]]},{"name":"Black Forest Pastry","variants":[["Regular",120]],"featured":true},{"name":"Chocolate Pastry","variants":[["Regular",120]]},{"name":"3 Milky Pastry","variants":[["Regular",300]]},{"name":"Lotus Pastry","variants":[["Regular",300]]},{"name":"Red Velvet Pastry","variants":[["Regular",300]]},{"name":"Coffee Pastry","variants":[["Regular",120]]}]},{"name":"Donuts","slug":"donuts","imageKey":"donuts","products":[{"name":"Lotus Donut","variants":[["Regular",250]],"featured":true},{"name":"Nutella Donut","variants":[["Regular",250]]},{"name":"Chocolate Donut","variants":[["Regular",150]]},{"name":"Chocolate Chip Donut","variants":[["Regular",150]]},{"name":"Caramel Donut","variants":[["Regular",150]]},{"name":"Fudge Donut","variants":[["Regular",200]]},{"name":"Oreo Donut","variants":[["Regular",200]]}]},{"name":"Sunday Cups","slug":"sunday-cups","imageKey":"sunday-cups","products":[{"name":"Lotus Sunday Cup","variants":[["Regular",300]]},{"name":"Oreo Sunday Cup","variants":[["Regular",300]]},{"name":"Chocolate Sunday Cup","variants":[["Regular",300]]},{"name":"Red Velvet Sunday Cup","variants":[["Regular",300]]},{"name":"Nutella Sunday Cup","variants":[["Regular",300]]}]},{"name":"Muffin Cupcakes","slug":"muffin-cupcakes","imageKey":"cupcakes","products":[{"name":"Oreo Muffin Cupcake","variants":[["Regular",250]],"verify":true},{"name":"Lotus Muffin Cupcake","variants":[["Regular",250]]},{"name":"Red Velvet Muffin Cupcake","variants":[["Regular",250]]},{"name":"Nutella Muffin Cupcake","variants":[["Regular",250]]},{"name":"Banana Bread Muffin Cupcake","variants":[["Regular",200]]},{"name":"Chocolate Chip Muffin Cupcake","variants":[["Regular",250]]}]},{"name":"Burgers","slug":"burgers","imageKey":"burgers","products":[{"name":"Mega Special Burger","variants":[["Regular",500]],"featured":true},{"name":"Zinger Burger","variants":[["Regular",400]]},{"name":"Tower Burger","variants":[["Regular",550]]},{"name":"Pizza Burger","variants":[["Regular",450]],"verify":true},{"name":"Zinger Cheese Burger","variants":[["Regular",450]],"verify":true},{"name":"Pati Burger Cheese","variants":[["Regular",300]]},{"name":"Shami Burger","variants":[["Regular",250]]}]},{"name":"Sandwiches","slug":"sandwiches","imageKey":"sandwiches","products":[{"name":"Grill Sandwich (Cheese)","variants":[["Regular",500]]},{"name":"Panini Sandwich (Cheese)","variants":[["Regular",500]]},{"name":"Club Sandwich","variants":[["Regular",500]]}]},{"name":"Nuggets, Wings and Fries","slug":"nuggets-wings-fries","imageKey":"fries","products":[{"name":"Plain Fries","variants":[["Regular",200]],"verify":true},{"name":"Loaded Mayo Fries","variants":[["Regular",300]],"verify":true,"featured":true},{"name":"Pizza Fries","variants":[["Regular",400]],"verify":true},{"name":"Hot Wings (6 Pcs)","variants":[["Regular",450]]},{"name":"Nuggets (6 Pcs)","variants":[["Regular",300]]},{"name":"Seekh Kabab (6 Pcs)","variants":[["Regular",600]]},{"name":"Hot Shot (12 Pcs)","variants":[["Regular",600]]}]},{"name":"Pizza","slug":"pizza","imageKey":"pizza","products":[{"name":"Mega Special Pizza","variants":[["Small (S)",750],["Medium (M)",1200],["Large (L)",1700],["Extra Large (XL)",2400]],"featured":true},{"name":"Crown Crust Pizza","variants":[["Small (S)",700],["Medium (M)",1200],["Large (L)",1700],["Extra Large (XL)",2350]]},{"name":"Kababish Pizza","variants":[["Small (S)",700],["Medium (M)",1200],["Large (L)",1700],["Extra Large (XL)",2350]]},{"name":"Sausage Pepperoni Pizza","variants":[["Small (S)",700],["Medium (M)",1200],["Large (L)",1700],["Extra Large (XL)",2300]]},{"name":"Cheese Stuffer Pizza","variants":[["Small (S)",700],["Medium (M)",1200],["Large (L)",1700],["Extra Large (XL)",2300]]},{"name":"Chicken Tikka Pizza","variants":[["Small (S)",650],["Medium (M)",1100],["Large (L)",1600],["Extra Large (XL)",2200]]},{"name":"Chicken Fajita Pizza","variants":[["Small (S)",650],["Medium (M)",1100],["Large (L)",1600],["Extra Large (XL)",2200]]},{"name":"Supreme Pizza","variants":[["Small (S)",650],["Medium (M)",1100],["Large (L)",1600],["Extra Large (XL)",2200]]},{"name":"Bar B.Q. Pizza","variants":[["Small (S)",650],["Medium (M)",1100],["Large (L)",1600],["Extra Large (XL)",2200]]},{"name":"Cheese Lover Pizza","variants":[["Small (S)",700],["Medium (M)",1200],["Large (L)",1700],["Extra Large (XL)",2300]]},{"name":"Vegetable Pizza","variants":[["Small (S)",660],["Medium (M)",1000],["Large (L)",1500],["Extra Large (XL)",2000]]}]}],"deals":[{"groupName":"Regular Deals","name":"Deal 1","price":900,"items":["1 Small Pizza","2 Regular Fries","2 Drinks (500ml)"],"schedule":"","verify":false},{"groupName":"Regular Deals","name":"Deal 2","price":1200,"items":["1 Small Pizza","6 Pc Hotshot","1 Loaded Fries","1 Drink (500ml)"],"schedule":"","verify":false},{"groupName":"Regular Deals","name":"Deal 3","price":1700,"items":["1 Medium Pizza","2 Pc Hotshot","1 Fries","1 Drink (500ml)"],"schedule":"","verify":false},{"groupName":"Student Deals","name":"Deal 1","price":1000,"items":["1 Loaded Fries","6 Hot Shots","2 Zinger Burgers"],"schedule":"","verify":false},{"groupName":"Student Deals","name":"Deal 2","price":1200,"items":["1 Small Pizza","1 Zinger Burger","1 Loaded Fries","1 Drink (500ml)"],"schedule":"","verify":false},{"groupName":"Student Deals","name":"Deal 3","price":1700,"items":["1 Medium Pizza","1 Loaded Fries","6 Pc Hotshot","1 Drink (500ml)"],"schedule":"","verify":false},{"groupName":"Midnight Deals","name":"Deal 1","price":1400,"items":["1 Medium Pizza","12 Pc Hotshot","1 Drink (500ml)"],"schedule":"Flyer prints “9:00PM UPTO” — confirm timing","verify":true},{"groupName":"Midnight Deals","name":"Deal 2","price":1000,"items":["1 Small Pizza","1 Loaded Fries","6 Pc Hotshot"],"schedule":"Flyer prints this as “DEAL 1” again — confirm name/timing","verify":true},{"groupName":"Family Deals","name":"Deal 1","price":2200,"items":["1 Large Pizza","2 Zinger Burgers","1 Loaded Fries"],"schedule":"","verify":false},{"groupName":"Family Deals","name":"Deal 2","price":2800,"items":["1 XL Pizza","2 Zinger Burgers","1 Drink (500ml)"],"schedule":"Flyer prints this as “DEAL 1” again — confirm name","verify":true}],"departments":[{"name":"Fast Food","slug":"fast-food","theme":"dark","imageKey":"deals","description":"S to XL pizzas, zinger and tower burgers, grill sandwiches, loaded fries and hot shots — the full fast-food counter.","categorySlugs":["pizza","burgers","sandwiches","nuggets-wings-fries"]},{"name":"Cakes","slug":"cakes","theme":"elegant","imageKey":"fresh-cream","description":"Fresh cream, flavour and mousse cakes in 1 and 2 Pound sizes, with brownies and pastries for the smaller celebrations.","categorySlugs":["cakes","fresh-cream-cakes","flavour-cakes","mousse-cakes","brownies","pastries"]},{"name":"Biscuits","slug":"biscuits","theme":"warm","imageKey":"biscuits","description":"Mix biscuits, cake rusk, khalifa khatai, bakarkhani and patties — stocked for chai time and guests.","categorySlugs":["biscuits"]},{"name":"Sweets","slug":"sweets","theme":"traditional","imageKey":"sweets","description":"Barfi, gulab jaman, rusgula, qalaqand and badam barfi — mithai for guests, gifts and meetha after dinner.","categorySlugs":["sweets"]},{"name":"Desserts","slug":"desserts","theme":"colourful","imageKey":"donuts","description":"Donuts, Sunday Cups and muffin cupcakes in Lotus, Oreo, Nutella and red velvet — small treats, ordered by the piece.","categorySlugs":["donuts","sunday-cups","muffin-cupcakes"]},{"name":"Deals","slug":"deals","theme":"purple","imageKey":"pizza","description":"Regular, Student, Midnight and Family combos — pizza, zingers, hot shots and loaded fries bundled in one tap.","categorySlugs":[]}]};
+var WA_NUMBER = "923395555225";
+var SLOW = false;
+try { var c = navigator.connection; if (c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ""))) SLOW = true; } catch (e) {}
+function imgTag(key, alt, cls) {
+  if (SLOW) return '<img class="' + (cls||"") + '" src="assets/' + key + '-400.webp" alt="' + alt + '" loading="lazy" decoding="async">';
+  return '<img class="' + (cls||"") + '" src="assets/' + key + '-400.webp" srcset="assets/' + key + '-400.webp 400w, assets/' + key + '-800.webp 800w" sizes="(max-width:640px) 100vw, 400px" alt="' + alt + '" loading="lazy" decoding="async">';
+}
+function rs(n) { return "Rs. " + n.toLocaleString("en-PK"); }
+function esc(s) { return String(s).replace(/[&<>"']/g, function (ch) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]; }); }
+
+/* Flatten catalogue into items with department + category */
+var catDept = {};
+DATA.departments.forEach(function (d) { d.categorySlugs.forEach(function (s) { catDept[s] = d.slug; }); });
+var deptBySlug = {}; DATA.departments.forEach(function (d) { deptBySlug[d.slug] = d; });
+var items = [];
+DATA.categories.forEach(function (cat) {
+  cat.products.forEach(function (p, i) {
+    items.push({ id: cat.slug + "-" + i, name: p.name, dept: catDept[cat.slug], cat: cat.name, catSlug: cat.slug, imageKey: cat.imageKey, variants: p.variants, verify: !!p.verify, featured: !!p.featured, deal: false });
+  });
+});
+DATA.deals.forEach(function (d, i) {
+  items.push({ id: "deal-" + i, name: d.groupName.replace(/ Deals$/, "") + " " + d.name, dept: "deals", cat: d.groupName, catSlug: "deals-" + d.groupName.toLowerCase().replace(/\s+/g, "-"), imageKey: "deals", variants: [["Deal", d.price]], verify: !!d.verify, featured: false, deal: true, dealItems: d.items, schedule: d.schedule || "" });
+});
+var itemById = {}; items.forEach(function (it) { itemById[it.id] = it; });
+
+/* Departments */
+document.getElementById("deptGrid").innerHTML = DATA.departments.map(function (d) {
+  var count = items.filter(function (it) { return it.dept === d.slug; }).length;
+  var unit = d.slug === "deals" ? "deals" : "items";
+  return '<button class="dept" data-dept="' + d.slug + '">' + imgTag(d.imageKey, d.name + " at MEGA BAKERS") +
+    '<div class="dept-body"><h3>' + esc(d.name) + '</h3><p>' + esc(d.description) + '</p>' +
+    '<span class="dept-count">' + count + " " + unit + ' →</span></div></button>';
+}).join("");
+
+/* Filter chips */
+var activeDept = "all", query = "";
+var chipsEl = document.getElementById("chips");
+function renderChips() {
+  var all = [{ slug: "all", name: "All" }].concat(DATA.departments);
+  chipsEl.innerHTML = all.map(function (d) {
+    return '<button class="chip" data-chip="' + d.slug + '" aria-pressed="' + (activeDept === d.slug) + '">' + esc(d.name) + "</button>";
+  }).join("");
+}
+renderChips();
+
+function cardHtml(it) {
+  var tags = "";
+  if (it.featured) tags += '<span class="tag">Popular</span>';
+  if (it.verify) tags += '<span class="tag verify">Price to confirm</span>';
+  var dealList = it.deal ? '<ul class="deal-items">' + it.dealItems.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
+    (it.schedule ? '<p class="note" style="margin:0">' + esc(it.schedule) + "</p>" : "") : "";
+  var control;
+  if (it.variants.length > 1) {
+    control = '<select class="variant" id="var-' + it.id + '" aria-label="Size for ' + esc(it.name) + '">' +
+      it.variants.map(function (v, i) { return '<option value="' + i + '">' + esc(v[0]) + " — " + rs(v[1]) + "</option>"; }).join("") + "</select>";
+  } else {
+    control = '<span class="price">' + rs(it.variants[0][1]) + (it.deal ? "<small>full deal</small>" : "") + "</span>";
+  }
+  return '<article class="card"><h4>' + esc(it.name) + "</h4>" + (tags ? '<div class="tags">' + tags + "</div>" : "") + dealList +
+    '<div class="row">' + control + '<button class="add" data-add="' + it.id + '">Add</button></div></article>';
+}
+
+function renderMenu() {
+  var q = query.trim().toLowerCase();
+  var visible = items.filter(function (it) {
+    if (activeDept !== "all" && it.dept !== activeDept) return false;
+    if (q && (it.name + " " + it.cat + " " + (deptBySlug[it.dept] ? deptBySlug[it.dept].name : "")).toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+  var groups = [], seen = {};
+  visible.forEach(function (it) {
+    if (!seen[it.catSlug]) { seen[it.catSlug] = { name: it.cat, imageKey: it.imageKey, items: [] }; groups.push(seen[it.catSlug]); }
+    seen[it.catSlug].items.push(it);
+  });
+  var list = document.getElementById("menuList");
+  if (!visible.length) {
+    list.innerHTML = '<div class="empty"><strong>Nothing matches “' + esc(query) + '”.</strong><br>Try another name, or call <a href="tel:+923395555225">0339-5555225</a> — the counter may still have it.</div>';
+  } else {
+    list.innerHTML = groups.map(function (g) {
+      var anchor = g.name === "Regular Deals" ? ' id="deals"' : "";
+      return '<div class="cat"' + anchor + '><div class="cat-head">' + imgTag(g.imageKey, g.name) +
+        "<div><h3>" + esc(g.name) + "</h3><span>" + g.items.length + (g.items.length === 1 ? " item" : " items") + "</span></div></div>" +
+        '<div class="grid">' + g.items.map(cardHtml).join("") + "</div></div>";
+    }).join("");
+  }
+  document.getElementById("resultNote").textContent = q || activeDept !== "all"
+    ? "Showing " + visible.length + " of " + items.length + " items" + (activeDept !== "all" ? " in " + deptBySlug[activeDept].name : "") + (q ? ' matching “' + query.trim() + '”' : "") + "."
+    : "All " + items.length + " items — 110 menu items and 10 deals.";
+}
+renderMenu();
+
+document.getElementById("search").addEventListener("input", function (e) { query = e.target.value; renderMenu(); });
+chipsEl.addEventListener("click", function (e) {
+  var b = e.target.closest("[data-chip]"); if (!b) return;
+  activeDept = b.getAttribute("data-chip"); renderChips(); renderMenu();
+});
+document.getElementById("deptGrid").addEventListener("click", function (e) {
+  var b = e.target.closest("[data-dept]"); if (!b) return;
+  activeDept = b.getAttribute("data-dept"); renderChips(); renderMenu();
+  document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
+});
+
+/* Cart (this browser only) */
+var cart = [];
+try { cart = JSON.parse(localStorage.getItem("mega-bakers-cart-v1") || "[]"); if (!Array.isArray(cart)) cart = []; } catch (e) { cart = []; }
+cart = cart.filter(function (l) { return itemById[l.id] && itemById[l.id].variants[l.v]; });
+function saveCart() { try { localStorage.setItem("mega-bakers-cart-v1", JSON.stringify(cart)); } catch (e) {} }
+function cartCount() { return cart.reduce(function (a, l) { return a + l.qty; }, 0); }
+function cartTotal() { return cart.reduce(function (a, l) { return a + itemById[l.id].variants[l.v][1] * l.qty; }, 0); }
+
+var toastTimer;
+function toast(msg) {
+  var t = document.getElementById("toast"); t.textContent = "✓ " + msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove("show"); }, 2200);
+}
+
+function orderText() {
+  var name = document.getElementById("custName").value.trim();
+  var phone = document.getElementById("custPhone").value.trim();
+  var addr = document.getElementById("custAddr").value.trim();
+  var note = document.getElementById("custNote").value.trim();
+  var pay = document.querySelector('input[name="payType"]:checked').value;
+  var lines = ["Assalamualaikum MEGA BAKERS, I would like to order:", ""];
+  cart.forEach(function (l, i) {
+    var it = itemById[l.id], v = it.variants[l.v];
+    lines.push((i + 1) + ". " + it.name + (it.variants.length > 1 ? " (" + v[0] + ")" : "") + " x" + l.qty + " — " + rs(v[1] * l.qty));
+  });
+  lines.push("", "Total: " + rs(cartTotal()), "Payment: " + pay);
+  if (name) lines.push("Name: " + name);
+  if (phone) lines.push("Mobile: " + phone);
+  if (pay === "Cash on delivery" && addr) lines.push("Address: " + addr);
+  if (note) lines.push("Note: " + note);
+  return lines.join("\n");
+}
+
+function renderCart() {
+  var badge = document.getElementById("cartBadge"), n = cartCount();
+  badge.textContent = n; badge.classList.toggle("show", n > 0);
+  var bar = document.getElementById("bottomBar");
+  bar.classList.toggle("show", n > 0);
+  document.getElementById("bottomLabel").textContent = "View cart · " + n + (n === 1 ? " item" : " items");
+  document.getElementById("bottomTotal").textContent = rs(cartTotal());
+  var box = document.getElementById("cartLines");
+  if (!cart.length) {
+    box.innerHTML = '<div class="empty"><strong>Your cart is empty.</strong><br>Add something tasty from the menu, then send the order on WhatsApp.</div>';
+    document.getElementById("checkoutForm").style.display = "none";
+  } else {
+    document.getElementById("checkoutForm").style.display = "";
+    box.innerHTML = cart.map(function (l, i) {
+      var it = itemById[l.id], v = it.variants[l.v];
+      return '<div class="line"><div class="line-info"><b>' + esc(it.name) + "</b><span>" +
+        (it.variants.length > 1 ? esc(v[0]) + " · " : "") + rs(v[1]) + " each</span><br>" +
+        '<button class="remove" data-remove="' + i + '">Remove</button></div>' +
+        '<div class="qty"><button data-dec="' + i + '" aria-label="Decrease quantity">−</button><b>' + l.qty + '</b><button data-inc="' + i + '" aria-label="Increase quantity">+</button></div>' +
+        '<div class="line-total">' + rs(v[1] * l.qty) + "</div></div>";
+    }).join("");
+  }
+  document.getElementById("cartTotal").textContent = rs(cartTotal());
+  var wa = document.getElementById("waCheckout");
+  if (cart.length) {
+    wa.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(orderText());
+    wa.removeAttribute("aria-disabled"); wa.style.opacity = "1"; wa.style.pointerEvents = "auto";
+  } else {
+    wa.href = "#"; wa.setAttribute("aria-disabled", "true"); wa.style.opacity = ".5"; wa.style.pointerEvents = "none";
+  }
+  saveCart();
+}
+renderCart();
+
+document.getElementById("menuList").addEventListener("click", function (e) {
+  var b = e.target.closest("[data-add]"); if (!b) return;
+  var id = b.getAttribute("data-add");
+  var sel = document.getElementById("var-" + id);
+  var v = sel ? parseInt(sel.value, 10) : 0;
+  var found = null;
+  cart.forEach(function (l) { if (l.id === id && l.v === v) found = l; });
+  if (found) found.qty++; else cart.push({ id: id, v: v, qty: 1 });
+  renderCart();
+  var badge = document.getElementById("cartBadge");
+  badge.classList.remove("pop"); void badge.offsetWidth; badge.classList.add("pop");
+  toast(itemById[id].name + " added to cart");
+});
+document.getElementById("cartLines").addEventListener("click", function (e) {
+  var inc = e.target.closest("[data-inc]"), dec = e.target.closest("[data-dec]"), rem = e.target.closest("[data-remove]");
+  if (inc) cart[+inc.getAttribute("data-inc")].qty++;
+  else if (dec) { var i = +dec.getAttribute("data-dec"); cart[i].qty--; if (cart[i].qty < 1) cart.splice(i, 1); }
+  else if (rem) cart.splice(+rem.getAttribute("data-remove"), 1);
+  else return;
+  renderCart();
+});
+["custName", "custPhone", "custAddr", "custNote"].forEach(function (id) {
+  document.getElementById(id).addEventListener("input", renderCart);
+});
+document.querySelectorAll('input[name="payType"]').forEach(function (r) {
+  r.addEventListener("change", function () {
+    document.getElementById("addrField").style.display =
+      document.querySelector('input[name="payType"]:checked').value === "Cash on delivery" ? "" : "none";
+    renderCart();
+  });
+});
+document.getElementById("clearCart").addEventListener("click", function () { cart = []; renderCart(); toast("Cart cleared"); });
+document.getElementById("copySummary").addEventListener("click", function () {
+  if (!cart.length) { toast("Cart is empty"); return; }
+  var text = orderText();
+  function done() { toast("Order summary copied"); }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+  else fallback();
+  function fallback() {
+    var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta);
+    ta.select(); try { document.execCommand("copy"); done(); } catch (e) { toast("Copy failed — use WhatsApp instead"); }
+    document.body.removeChild(ta);
+  }
+});
+
+var drawer = document.getElementById("drawer"), back = document.getElementById("drawerBack");
+function openCart() { drawer.classList.add("open"); back.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); }
+function closeCart() { drawer.classList.remove("open"); back.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); }
+document.getElementById("cartOpen").addEventListener("click", openCart);
+document.getElementById("bottomCart").addEventListener("click", openCart);
+document.getElementById("cartClose").addEventListener("click", closeCart);
+back.addEventListener("click", closeCart);
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeCart(); });
+</script>
+</body>
+</html>
